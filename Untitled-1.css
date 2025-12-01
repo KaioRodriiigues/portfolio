@@ -1,0 +1,36 @@
+/* Estilos gerais dos projetos */
+#projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 30%;
+    background-color: #f4f4f4;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    opacity: 1;  /* Torna os cards visíveis */
+    transition: opacity 0.5s ease-in-out;  /* Transição suave para a opacidade */
+}
+
+/* Cards extras (serão escondidos inicialmente) */
+.extra {
+    display: none;
+    opacity: 0;
+}
+
+/* Estilo do botão */
+#ver-mais-btn {
+    padding: 10px 20px;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#ver-mais-btn:hover {
+    background-color: #005bb5;
+}
